@@ -46,7 +46,7 @@ jobs:
 
       - name: Run unit & integration tests
         run: |
-          pytest -v
+          python -m pytest -v
 
       - name: Generate Windows icon
         run: |
